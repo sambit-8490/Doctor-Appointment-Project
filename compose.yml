@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   mongo:
-    image: mongo
+    image: mongo:latest
     container_name: medicare-mongo
     restart: always
     ports:
